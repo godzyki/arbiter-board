@@ -15,6 +15,7 @@
 ## Структура
 
 - `docs/arbiter-spec.md` — ТЗ арбитра (главный экземпляр)
+- `docs/pinout.md` — распиновка STM32G474VET6 (принята за основу)
 - `docs/pi-task-uk.md` — ТЗ на доработку ПЗ Raspberry Pi (укр.)
 - `firmware/` — проект STM32CubeIDE; `firmware/core` — переносимое ядро с тестами (см. `firmware/README.md`)
 - `hardware/` — требования к плате (`board-requirements.md`), схема и разводка
