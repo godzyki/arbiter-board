@@ -7,7 +7,7 @@ void arb_default_config(arb_config_t *c)
 {
     c->t_main_lost_ms = 200; c->t_sub1_lost_ms = 100; c->t_sub2_lost_ms = 100;
     c->t_up_ms = 2000; c->init_ms = 1000;
-    c->neutral_window_us = 80; c->request_thr_us = 1800; c->slew_us_per_s = 2000;
+    c->neutral_window_us = 80; c->request_thr_us = 1800;
     c->lq_lost_pct = 50; c->lq_back_pct = 70; c->lq_avg_ms = 500;
     c->sw_high_us = 1700; c->sw_low_us = 1300;
 }
@@ -79,18 +79,10 @@ static void src_values(const arbiter_t *a, src_id_t s, uint16_t *l, uint16_t *r)
 static arb_state_t st_of(src_id_t s) { return (arb_state_t)(ST_MAIN + (int)s); }
 static int src_of(arb_state_t st) { return (st >= ST_MAIN && st <= ST_SUB2) ? (int)(st - ST_MAIN) : -1; }
 
-static uint16_t step_toward(uint16_t cur, uint16_t tgt, uint32_t step)
-{
-    if (cur < tgt) return ((uint32_t)(tgt - cur) <= step) ? tgt : (uint16_t)(cur + step);
-    return ((uint32_t)(cur - tgt) <= step) ? tgt : (uint16_t)(cur - step);
-}
-
 void arb_tick(arbiter_t *a, uint32_t now)
 {
     const arb_config_t *c = &a->cfg;
     if (!a->started) { a->started = true; a->start_ms = now; }
-    uint32_t dt = a->ticked ? age(now, a->last_tick_ms) : 0;
-    a->ticked = true; a->last_tick_ms = now;
 
     /* --- связь --- */
     a->alive[SRC_MAIN] = a->main_seen && age(now, a->main_frame_ms) <= c->t_main_lost_ms
@@ -125,14 +117,14 @@ void arb_tick(arbiter_t *a, uint32_t now)
     int cur = src_of(a->state);
 
     if (desired < 0) {
-        a->state = ST_STOP; a->entering = false; a->slew_active = false;
+        a->state = ST_STOP; a->entering = false;
     } else if (cur == desired) {
         /* без изменений */
     } else if (cur >= 0 && cand[cur]) {
         /* текущий жив, кандидат выше: возврат вверх только после T_up и при нейтрали газа */
         uint16_t l, r; src_values(a, (src_id_t)desired, &l, &r);
         if (age(now, a->cand_since[desired]) >= c->t_up_ms && neutral(a, l, r)) {
-            a->state = st_of((src_id_t)desired); a->entering = false; a->slew_active = true;
+            a->state = st_of((src_id_t)desired); a->entering = false;
         }
     } else {
         /* текущий потерян или исключён, либо STOP */
@@ -140,14 +132,14 @@ void arb_tick(arbiter_t *a, uint32_t now)
         uint16_t l, r; src_values(a, (src_id_t)desired, &l, &r);
         if (down) {
             /* вниз: состояние меняется сразу, выход 1500 до нейтрали газа нового источника */
-            a->state = st_of((src_id_t)desired); a->entering = true; a->slew_active = false;
+            a->state = st_of((src_id_t)desired); a->entering = true;
             a->out_l = a->out_r = 1500;
         } else if (age(now, a->cand_since[desired]) >= c->t_up_ms && neutral(a, l, r)) {
             /* из STOP (или после потери текущего, кандидат выше): T_up и нейтраль */
-            a->state = st_of((src_id_t)desired); a->entering = false; a->slew_active = true;
+            a->state = st_of((src_id_t)desired); a->entering = false;
             a->out_l = a->out_r = 1500;
         } else {
-            a->state = ST_STOP; a->entering = false; a->slew_active = false;
+            a->state = ST_STOP; a->entering = false;
         }
     }
 
@@ -159,16 +151,9 @@ void arb_tick(arbiter_t *a, uint32_t now)
         uint16_t l, r; src_values(a, (src_id_t)cur, &l, &r);
         if (a->entering) {
             a->out_l = a->out_r = 1500;
-            if (neutral(a, l, r)) { a->entering = false; a->slew_active = true; }
+            if (neutral(a, l, r)) a->entering = false;
         }
-        if (!a->entering) {
-            if (a->slew_active) {
-                uint32_t step = (uint32_t)((uint64_t)c->slew_us_per_s * dt / 1000u);
-                a->out_l = step_toward(a->out_l, l, step);
-                a->out_r = step_toward(a->out_r, r, step);
-                if (a->out_l == l && a->out_r == r) a->slew_active = false;
-            } else { a->out_l = l; a->out_r = r; }
-        }
+        if (!a->entering) { a->out_l = l; a->out_r = r; }
     }
 
 fill:
@@ -186,7 +171,7 @@ fill:
             if (i == act) m = a->entering ? LED_BLINK_4HZ : LED_ON;
             else if (excl) m = LED_BLINK_1HZ;
             else if (i == want) m = LED_BLINK_4HZ;   /* ждёт входа вверх: T_up и нейтраль газа */
-            else m = LED_OFF;   /* живой резерв: в ТЗ не определено */
+            else m = LED_OFF;   /* живой резерв не показывается */
         }
         a->out.led[i] = m;
     }

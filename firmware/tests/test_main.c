@@ -128,7 +128,7 @@ static void test_init_and_stop(void)
     CHECK(OUT(&s).left_us == 1500 && OUT(&s).right_us == 1500);
 }
 
-static void test_main_takeover_and_slew(void)
+static void test_main_takeover(void)
 {
     sim_t s; sim_init(&s);
     s.m_on = true; s.m_req = 2000;
@@ -144,24 +144,19 @@ static void test_main_takeover_and_slew(void)
     CHECK(OUT(&s).left_us == 2000 && OUT(&s).right_us == 2000);
 }
 
-static void test_slew_on_up_transition(void)
+static void test_up_transition_passes_value_directly(void)
 {
+    /* плавность обеспечивает ESC (0,7 с), арбитр значение не сглаживает */
     sim_t s; sim_init(&s);
     s.s1_on = true;
     sim_run(&s, 4000);
     s.s1_l = s.s1_r = 1900;
     sim_run(&s, 1000);
     CHECK(OUT(&s).left_us == 1900);
-    s.m_on = true; s.m_req = 2000; s.m_l = s.m_r = 1500;   /* main в нейтрали, T_up пройдёт */
+    s.m_on = true; s.m_req = 2000; s.m_l = s.m_r = 1500;
     sim_run(&s, 2100);
     CHECK(OUT(&s).state == ST_MAIN);
-    uint16_t a1 = OUT(&s).left_us;
-    CHECK(a1 < 1900 && a1 > 1500);                         /* идёт вниз к нейтрали, а не скачком */
-    sim_run(&s, 100);
-    uint16_t a2 = OUT(&s).left_us;
-    CHECK(a1 - a2 <= 2 * 105 && a1 > a2);                  /* не быстрее 2 мкс/мс */
-    sim_run(&s, 400);
-    CHECK(OUT(&s).left_us == 1500);
+    CHECK(OUT(&s).left_us == 1500 && OUT(&s).right_us == 1500);
 }
 
 static void test_neutral_required_to_enter(void)
@@ -317,7 +312,7 @@ static void test_sub2_failsafe_flag(void)
 int main(void)
 {
     test_crsf(); test_sbus(); test_guard();
-    test_init_and_stop(); test_main_takeover_and_slew(); test_slew_on_up_transition(); test_neutral_required_to_enter();
+    test_init_and_stop(); test_main_takeover(); test_up_transition_passes_value_directly(); test_neutral_required_to_enter();
     test_main_failure_to_sub1_with_neutral_wait(); test_counter_freeze_means_lost();
     test_request_drop_and_return(); test_main_only_without_request_gives_stop();
     test_up_waits_for_neutral(); test_sub1_exclusion_switch(); test_sub1_takes_over_with_switch_down();

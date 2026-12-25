@@ -17,7 +17,6 @@ typedef struct {
     uint16_t init_ms;            /* 1000: STOP не менее 1 с после старта */
     uint16_t neutral_window_us;  /* 80 (±8 % полного хода 1000 мкс) */
     uint16_t request_thr_us;     /* 1800 */
-    uint16_t slew_us_per_s;      /* 2000: полный ход 1000 мкс за 0,5 с */
     uint8_t  lq_lost_pct;        /* 50 */
     uint8_t  lq_back_pct;        /* 70 */
     uint16_t lq_avg_ms;          /* 500 */
@@ -38,9 +37,7 @@ typedef struct {
     arb_output_t out;
     arb_state_t  state;
     bool         entering;       /* источник выбран, но газ ещё не в нейтрали: выход 1500 */
-    bool         slew_active;
     uint32_t     start_ms; bool started;
-    uint32_t     last_tick_ms; bool ticked;
     uint16_t     out_l, out_r;
     /* main */
     bool main_seen; uint32_t main_frame_ms, main_cnt_ms; uint16_t main_cnt;
