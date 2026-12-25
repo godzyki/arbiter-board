@@ -16,8 +16,8 @@
 
 - `docs/arbiter-spec.md` — ТЗ арбитра (главный экземпляр)
 - `docs/pi-task-uk.md` — ТЗ на доработку ПЗ Raspberry Pi (укр.)
-- `firmware/` — проект STM32CubeIDE
-- `hardware/` — схема и разводка платы
+- `firmware/` — проект STM32CubeIDE; `firmware/core` — переносимое ядро с тестами (см. `firmware/README.md`)
+- `hardware/` — требования к плате (`board-requirements.md`), схема и разводка
 - `tools/` — скрипты для дампов UART и проверки кадров CRSF и SBUS
 
 ## Правила
