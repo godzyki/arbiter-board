@@ -17,3 +17,5 @@ __pycache__/
 Thumbs.db
 .vscode/
 firmware/tests/test_main
+firmware/build/
+firmware/deps/
