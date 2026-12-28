@@ -25,7 +25,7 @@
 | TX sub1 | PA2 | USART2_TX, AF7 |
 | TX sub2 | PB10 | USART3_TX, AF7 |
 | FDCAN1 RX / TX | PD0 / PD1 | FDCAN1, AF9 |
-| Датчики скорости бортов | PB6, PB7 | TIM4_CH1, TIM4_CH2, AF2 (захват) |
+| Датчики скорости бортов (в плате версии 1 не разведены) | PB6, PB7 | TIM4_CH1, TIM4_CH2, AF2 (захват) |
 
 ## Что не занято намеренно
 

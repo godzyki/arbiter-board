@@ -1,0 +1,2220 @@
+{
+ "parts": [
+  {
+   "ref": "J1",
+   "mpn": "Solder pads 1x2 power",
+   "package": "Wire pads 5.08mm",
+   "role": "5 V DC input, wires soldered",
+   "sheet": "Power"
+  },
+  {
+   "ref": "F1",
+   "mpn": "SMD1812P200TF16",
+   "package": "1812",
+   "lcsc": "C20812",
+   "value": "2A hold",
+   "role": "Input PTC fuse",
+   "sheet": "Power"
+  },
+  {
+   "ref": "Q1",
+   "mpn": "AO3401A",
+   "package": "SOT-23",
+   "lcsc": "C15127",
+   "role": "Reverse polarity protection",
+   "sheet": "Power"
+  },
+  {
+   "ref": "R1",
+   "mpn": "0603WAF1002T5E",
+   "package": "0603",
+   "lcsc": "C25804",
+   "value": "10kΩ",
+   "role": "Q1 gate to GND",
+   "sheet": "Power"
+  },
+  {
+   "ref": "D1",
+   "mpn": "SMBJ5.0A",
+   "package": "SMB",
+   "lcsc": "C113974",
+   "value": "5V",
+   "role": "5 V rail TVS",
+   "sheet": "Power"
+  },
+  {
+   "ref": "C1",
+   "mpn": "CL31A226KAHNNNE",
+   "package": "1206",
+   "lcsc": "C12891",
+   "value": "22uF",
+   "role": "5 V bulk",
+   "sheet": "Power"
+  },
+  {
+   "ref": "C2",
+   "mpn": "CL31A226KAHNNNE",
+   "package": "1206",
+   "lcsc": "C12891",
+   "value": "22uF",
+   "role": "5 V bulk",
+   "sheet": "Power"
+  },
+  {
+   "ref": "C3",
+   "mpn": "CC0603KRX7R9BB104",
+   "package": "0603",
+   "lcsc": "C14663",
+   "value": "100nF",
+   "role": "5 V bypass",
+   "sheet": "Power"
+  },
+  {
+   "ref": "U2",
+   "mpn": "AP2112K-3.3TRG1",
+   "package": "SOT-23-5",
+   "lcsc": "C51118",
+   "value": "3.3V 600mA",
+   "role": "3.3 V LDO",
+   "sheet": "Power"
+  },
+  {
+   "ref": "C4",
+   "mpn": "CL21A106KAYNNNE",
+   "package": "0805",
+   "lcsc": "C15850",
+   "value": "10uF",
+   "role": "LDO input",
+   "sheet": "Power"
+  },
+  {
+   "ref": "C5",
+   "mpn": "CL21A106KAYNNNE",
+   "package": "0805",
+   "lcsc": "C15850",
+   "value": "10uF",
+   "role": "LDO output",
+   "sheet": "Power"
+  },
+  {
+   "ref": "C6",
+   "mpn": "CC0603KRX7R9BB104",
+   "package": "0603",
+   "lcsc": "C14663",
+   "value": "100nF",
+   "role": "3.3 V bypass",
+   "sheet": "Power"
+  },
+  {
+   "ref": "U1",
+   "mpn": "STM32G474VET6",
+   "package": "LQFP-100",
+   "lcsc": "C431632",
+   "role": "Arbiter MCU",
+   "sheet": "MCU"
+  },
+  {
+   "ref": "C7",
+   "mpn": "CC0603KRX7R9BB104",
+   "package": "0603",
+   "lcsc": "C14663",
+   "value": "100nF",
+   "role": "VDD pin 24",
+   "sheet": "MCU"
+  },
+  {
+   "ref": "C8",
+   "mpn": "CC0603KRX7R9BB104",
+   "package": "0603",
+   "lcsc": "C14663",
+   "value": "100nF",
+   "role": "VDD pin 49",
+   "sheet": "MCU"
+  },
+  {
+   "ref": "C9",
+   "mpn": "CC0603KRX7R9BB104",
+   "package": "0603",
+   "lcsc": "C14663",
+   "value": "100nF",
+   "role": "VDD pin 64",
+   "sheet": "MCU"
+  },
+  {
+   "ref": "C10",
+   "mpn": "CC0603KRX7R9BB104",
+   "package": "0603",
+   "lcsc": "C14663",
+   "value": "100nF",
+   "role": "VDD pin 75",
+   "sheet": "MCU"
+  },
+  {
+   "ref": "C11",
+   "mpn": "CC0603KRX7R9BB104",
+   "package": "0603",
+   "lcsc": "C14663",
+   "value": "100nF",
+   "role": "VDD pin 100",
+   "sheet": "MCU"
+  },
+  {
+   "ref": "C12",
+   "mpn": "CL21A106KAYNNNE",
+   "package": "0805",
+   "lcsc": "C15850",
+   "value": "10uF",
+   "role": "MCU bulk",
+   "sheet": "MCU"
+  },
+  {
+   "ref": "C13",
+   "mpn": "CC0603KRX7R9BB104",
+   "package": "0603",
+   "lcsc": "C14663",
+   "value": "100nF",
+   "role": "VBAT pin 6",
+   "sheet": "MCU"
+  },
+  {
+   "ref": "FB1",
+   "mpn": "GZ1608D601TF",
+   "package": "0603",
+   "lcsc": "C1002",
+   "value": "600Ω@100MHz",
+   "role": "VDDA filter",
+   "sheet": "MCU"
+  },
+  {
+   "ref": "C14",
+   "mpn": "CL10A105KB8NNNC",
+   "package": "0603",
+   "lcsc": "C15849",
+   "value": "1uF",
+   "role": "VDDA",
+   "sheet": "MCU"
+  },
+  {
+   "ref": "C15",
+   "mpn": "CC0603KRX7R9BB104",
+   "package": "0603",
+   "lcsc": "C14663",
+   "value": "100nF",
+   "role": "VDDA",
+   "sheet": "MCU"
+  },
+  {
+   "ref": "C16",
+   "mpn": "CL10A105KB8NNNC",
+   "package": "0603",
+   "lcsc": "C15849",
+   "value": "1uF",
+   "role": "VREF+",
+   "sheet": "MCU"
+  },
+  {
+   "ref": "C17",
+   "mpn": "CC0603KRX7R9BB104",
+   "package": "0603",
+   "lcsc": "C14663",
+   "value": "100nF",
+   "role": "VREF+",
+   "sheet": "MCU"
+  },
+  {
+   "ref": "Y1",
+   "mpn": "3225 8M 12PF 10PPM",
+   "package": "SMD3225-4P",
+   "lcsc": "C5181478",
+   "value": "8MHz 12pF",
+   "role": "HSE crystal",
+   "sheet": "MCU"
+  },
+  {
+   "ref": "C18",
+   "mpn": "CL10C180JB8NNNC",
+   "package": "0603",
+   "lcsc": "C1647",
+   "value": "18pF",
+   "role": "HSE load",
+   "sheet": "MCU"
+  },
+  {
+   "ref": "C19",
+   "mpn": "CL10C180JB8NNNC",
+   "package": "0603",
+   "lcsc": "C1647",
+   "value": "18pF",
+   "role": "HSE load",
+   "sheet": "MCU"
+  },
+  {
+   "ref": "J7",
+   "mpn": "Solder pads 1x5",
+   "package": "Pads 2.54mm",
+   "role": "SWD: 3V3 SWDIO SWCLK NRST GND",
+   "sheet": "Debug"
+  },
+  {
+   "ref": "SW1",
+   "mpn": "TS-1187A-B-A-B",
+   "package": "SMD-4P,5.1x5.1mm",
+   "lcsc": "C318884",
+   "role": "Reset button",
+   "sheet": "Debug"
+  },
+  {
+   "ref": "C20",
+   "mpn": "CC0603KRX7R9BB104",
+   "package": "0603",
+   "lcsc": "C14663",
+   "value": "100nF",
+   "role": "NRST filter",
+   "sheet": "Debug"
+  },
+  {
+   "ref": "SW2",
+   "mpn": "TS-1187A-B-A-B",
+   "package": "SMD-4P,5.1x5.1mm",
+   "lcsc": "C318884",
+   "role": "BOOT0 button",
+   "sheet": "Debug"
+  },
+  {
+   "ref": "R2",
+   "mpn": "0603WAF1002T5E",
+   "package": "0603",
+   "lcsc": "C25804",
+   "value": "10kΩ",
+   "role": "BOOT0 pull-down",
+   "sheet": "Debug"
+  },
+  {
+   "ref": "J2",
+   "mpn": "Solder pads 1x2",
+   "package": "Pads 2.54mm",
+   "role": "Pi CRSF: signal, GND",
+   "sheet": "Input Pi"
+  },
+  {
+   "ref": "D2",
+   "mpn": "H3V3LD5B",
+   "package": "SOD-523",
+   "lcsc": "C20615817",
+   "value": "3.3V 12.5pF",
+   "role": "ESD",
+   "sheet": "Input Pi"
+  },
+  {
+   "ref": "R3",
+   "mpn": "0603WAF2200T5E",
+   "package": "0603",
+   "lcsc": "C22962",
+   "value": "220Ω",
+   "role": "RX series",
+   "sheet": "Input Pi"
+  },
+  {
+   "ref": "R4",
+   "mpn": "0603WAF1002T5E",
+   "package": "0603",
+   "lcsc": "C25804",
+   "value": "10kΩ",
+   "role": "Idle-high pull-up",
+   "sheet": "Input Pi"
+  },
+  {
+   "ref": "J3",
+   "mpn": "Solder pads 1x3",
+   "package": "Pads 2.54mm",
+   "role": "ELRS: +5V, GND, signal",
+   "sheet": "Input ELRS"
+  },
+  {
+   "ref": "F2",
+   "mpn": "SMD0805B050TF",
+   "package": "0805",
+   "lcsc": "C269104",
+   "value": "500mA hold",
+   "role": "ELRS supply PTC",
+   "sheet": "Input ELRS"
+  },
+  {
+   "ref": "C21",
+   "mpn": "CL21A106KAYNNNE",
+   "package": "0805",
+   "lcsc": "C15850",
+   "value": "10uF",
+   "role": "ELRS supply",
+   "sheet": "Input ELRS"
+  },
+  {
+   "ref": "D3",
+   "mpn": "H3V3LD5B",
+   "package": "SOD-523",
+   "lcsc": "C20615817",
+   "value": "3.3V 12.5pF",
+   "role": "ESD",
+   "sheet": "Input ELRS"
+  },
+  {
+   "ref": "R5",
+   "mpn": "0603WAF2200T5E",
+   "package": "0603",
+   "lcsc": "C22962",
+   "value": "220Ω",
+   "role": "RX series",
+   "sheet": "Input ELRS"
+  },
+  {
+   "ref": "R6",
+   "mpn": "0603WAF1002T5E",
+   "package": "0603",
+   "lcsc": "C25804",
+   "value": "10kΩ",
+   "role": "Idle-high pull-up",
+   "sheet": "Input ELRS"
+  },
+  {
+   "ref": "J4",
+   "mpn": "Solder pads 1x3",
+   "package": "Pads 2.54mm",
+   "role": "HotRC: +5V, GND, SBUS",
+   "sheet": "Input HotRC"
+  },
+  {
+   "ref": "F3",
+   "mpn": "SMD0805B050TF",
+   "package": "0805",
+   "lcsc": "C269104",
+   "value": "500mA hold",
+   "role": "HotRC supply PTC",
+   "sheet": "Input HotRC"
+  },
+  {
+   "ref": "C22",
+   "mpn": "CL21A106KAYNNNE",
+   "package": "0805",
+   "lcsc": "C15850",
+   "value": "10uF",
+   "role": "HotRC supply",
+   "sheet": "Input HotRC"
+  },
+  {
+   "ref": "D4",
+   "mpn": "H3V3LD5B",
+   "package": "SOD-523",
+   "lcsc": "C20615817",
+   "value": "3.3V 12.5pF",
+   "role": "ESD",
+   "sheet": "Input HotRC"
+  },
+  {
+   "ref": "R7",
+   "mpn": "0603WAF2200T5E",
+   "package": "0603",
+   "lcsc": "C22962",
+   "value": "220Ω",
+   "role": "RX series",
+   "sheet": "Input HotRC"
+  },
+  {
+   "ref": "R8",
+   "mpn": "0603WAF1002T5E",
+   "package": "0603",
+   "lcsc": "C25804",
+   "value": "10kΩ",
+   "role": "Idle-low pull-down (inverted SBUS)",
+   "sheet": "Input HotRC"
+  },
+  {
+   "ref": "J5",
+   "mpn": "Solder pads 1x2",
+   "package": "Pads 2.54mm",
+   "role": "Left ESC: signal, GND",
+   "sheet": "ESC outputs"
+  },
+  {
+   "ref": "R9",
+   "mpn": "0603WAF2200T5E",
+   "package": "0603",
+   "lcsc": "C22962",
+   "value": "220Ω",
+   "role": "PWM series, left",
+   "sheet": "ESC outputs"
+  },
+  {
+   "ref": "R10",
+   "mpn": "0603WAF1002T5E",
+   "package": "0603",
+   "lcsc": "C25804",
+   "value": "10kΩ",
+   "role": "PWM pull-down, left",
+   "sheet": "ESC outputs"
+  },
+  {
+   "ref": "D5",
+   "mpn": "H3V3LD5B",
+   "package": "SOD-523",
+   "lcsc": "C20615817",
+   "value": "3.3V 12.5pF",
+   "role": "ESD, left",
+   "sheet": "ESC outputs"
+  },
+  {
+   "ref": "J6",
+   "mpn": "Solder pads 1x2",
+   "package": "Pads 2.54mm",
+   "role": "Right ESC: signal, GND",
+   "sheet": "ESC outputs"
+  },
+  {
+   "ref": "R11",
+   "mpn": "0603WAF2200T5E",
+   "package": "0603",
+   "lcsc": "C22962",
+   "value": "220Ω",
+   "role": "PWM series, right",
+   "sheet": "ESC outputs"
+  },
+  {
+   "ref": "R12",
+   "mpn": "0603WAF1002T5E",
+   "package": "0603",
+   "lcsc": "C25804",
+   "value": "10kΩ",
+   "role": "PWM pull-down, right",
+   "sheet": "ESC outputs"
+  },
+  {
+   "ref": "D6",
+   "mpn": "H3V3LD5B",
+   "package": "SOD-523",
+   "lcsc": "C20615817",
+   "value": "3.3V 12.5pF",
+   "role": "ESD, right",
+   "sheet": "ESC outputs"
+  },
+  {
+   "ref": "D7",
+   "mpn": "KT-0805G",
+   "package": "0805",
+   "lcsc": "C2297",
+   "value": "Green",
+   "role": "MAIN LED",
+   "sheet": "Indicators"
+  },
+  {
+   "ref": "R13",
+   "mpn": "0603WAF2200T5E",
+   "package": "0603",
+   "lcsc": "C22962",
+   "value": "220Ω",
+   "role": "MAIN LED",
+   "sheet": "Indicators"
+  },
+  {
+   "ref": "D8",
+   "mpn": "KT-0805Y",
+   "package": "0805",
+   "lcsc": "C2296",
+   "value": "Yellow",
+   "role": "SUB1 LED",
+   "sheet": "Indicators"
+  },
+  {
+   "ref": "R14",
+   "mpn": "0603WAF4700T5E",
+   "package": "0603",
+   "lcsc": "C23179",
+   "value": "470Ω",
+   "role": "SUB1 LED",
+   "sheet": "Indicators"
+  },
+  {
+   "ref": "D9",
+   "mpn": "KT-0805Y",
+   "package": "0805",
+   "lcsc": "C2296",
+   "value": "Yellow",
+   "role": "SUB2 LED",
+   "sheet": "Indicators"
+  },
+  {
+   "ref": "R15",
+   "mpn": "0603WAF4700T5E",
+   "package": "0603",
+   "lcsc": "C23179",
+   "value": "470Ω",
+   "role": "SUB2 LED",
+   "sheet": "Indicators"
+  },
+  {
+   "ref": "D10",
+   "mpn": "NCD0805R1",
+   "package": "0805",
+   "lcsc": "C84256",
+   "value": "Red",
+   "role": "STOP LED",
+   "sheet": "Indicators"
+  },
+  {
+   "ref": "R16",
+   "mpn": "0603WAF4700T5E",
+   "package": "0603",
+   "lcsc": "C23179",
+   "value": "470Ω",
+   "role": "STOP LED",
+   "sheet": "Indicators"
+  },
+  {
+   "ref": "D11",
+   "mpn": "KT-0805W",
+   "package": "0805",
+   "lcsc": "C34499",
+   "value": "White",
+   "role": "Debug LED",
+   "sheet": "Indicators"
+  },
+  {
+   "ref": "R17",
+   "mpn": "0603WAF2200T5E",
+   "package": "0603",
+   "lcsc": "C22962",
+   "value": "220Ω",
+   "role": "Debug LED",
+   "sheet": "Indicators"
+  },
+  {
+   "ref": "J8",
+   "mpn": "Solder pads 1x3",
+   "package": "Pads 2.54mm",
+   "role": "FDCAN1 reserve: TX, RX, GND (3.3 V logic)",
+   "sheet": "Reserve"
+  },
+  {
+   "ref": "J11",
+   "mpn": "Solder pads 1x4",
+   "package": "Pads 2.54mm",
+   "role": "UART TX reserve: PA9, PA2, PB10, GND",
+   "sheet": "Reserve"
+  }
+ ],
+ "schematic": [
+  {
+   "ref": "J1",
+   "pins": {
+    "1": "VIN_5V",
+    "2": "GND"
+   },
+   "pin_names": {
+    "1": "+5V IN",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "F1",
+   "pins": {
+    "1": "VIN_5V",
+    "2": "VIN_FUSED"
+   }
+  },
+  {
+   "ref": "Q1",
+   "pins": {
+    "1": "Q1_GATE",
+    "2": "+5V",
+    "3": "VIN_FUSED"
+   },
+   "pin_names": {
+    "1": "G",
+    "2": "S",
+    "3": "D"
+   }
+  },
+  {
+   "ref": "R1",
+   "pins": {
+    "1": "Q1_GATE",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "D1",
+   "pins": {
+    "1": "+5V",
+    "2": "GND"
+   },
+   "pin_names": {
+    "1": "C",
+    "2": "A"
+   }
+  },
+  {
+   "ref": "C1",
+   "pins": {
+    "1": "+5V",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "C2",
+   "pins": {
+    "1": "+5V",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "C3",
+   "pins": {
+    "1": "+5V",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "U2",
+   "pins": {
+    "1": "+5V",
+    "2": "GND",
+    "3": "+5V",
+    "4": "NC",
+    "5": "+3V3"
+   },
+   "pin_names": {
+    "1": "VIN",
+    "2": "GND",
+    "3": "EN",
+    "4": "NC",
+    "5": "VOUT"
+   }
+  },
+  {
+   "ref": "C4",
+   "pins": {
+    "1": "+5V",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "C5",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "C6",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "U1",
+   "pins": {
+    "1": "LED_MAIN",
+    "2": "LED_SUB1",
+    "3": "LED_SUB2",
+    "4": "LED_STOP",
+    "5": "LED_DBG",
+    "6": "+3V3",
+    "7": "NC",
+    "8": "NC",
+    "9": "NC",
+    "10": "NC",
+    "11": "NC",
+    "12": "OSC_IN",
+    "13": "OSC_OUT",
+    "14": "NRST",
+    "15": "NC",
+    "16": "NC",
+    "17": "NC",
+    "18": "NC",
+    "19": "NC",
+    "20": "NC",
+    "21": "NC",
+    "22": "TX_SUB1",
+    "23": "GND",
+    "24": "+3V3",
+    "25": "RX_SUB1",
+    "26": "NC",
+    "27": "NC",
+    "28": "PWM_L",
+    "29": "PWM_R",
+    "30": "NC",
+    "31": "NC",
+    "32": "NC",
+    "33": "NC",
+    "34": "NC",
+    "35": "GND",
+    "36": "VDDA",
+    "37": "VDDA",
+    "38": "NC",
+    "39": "NC",
+    "40": "NC",
+    "41": "NC",
+    "42": "NC",
+    "43": "NC",
+    "44": "NC",
+    "45": "NC",
+    "46": "NC",
+    "47": "TX_SUB2",
+    "48": "GND",
+    "49": "+3V3",
+    "50": "RX_SUB2",
+    "51": "NC",
+    "52": "NC",
+    "53": "NC",
+    "54": "NC",
+    "55": "NC",
+    "56": "NC",
+    "57": "NC",
+    "58": "NC",
+    "59": "NC",
+    "60": "NC",
+    "61": "NC",
+    "62": "NC",
+    "63": "GND",
+    "64": "+3V3",
+    "65": "NC",
+    "66": "NC",
+    "67": "NC",
+    "68": "NC",
+    "69": "NC",
+    "70": "TX_MAIN",
+    "71": "RX_MAIN",
+    "72": "NC",
+    "73": "NC",
+    "74": "GND",
+    "75": "+3V3",
+    "76": "SWDIO",
+    "77": "SWCLK",
+    "78": "NC",
+    "79": "NC",
+    "80": "NC",
+    "81": "NC",
+    "82": "CAN_RX",
+    "83": "CAN_TX",
+    "84": "NC",
+    "85": "NC",
+    "86": "NC",
+    "87": "NC",
+    "88": "NC",
+    "89": "NC",
+    "90": "NC",
+    "91": "NC",
+    "92": "NC",
+    "93": "NC",
+    "94": "NC",
+    "95": "BOOT0",
+    "96": "NC",
+    "97": "NC",
+    "98": "NC",
+    "99": "GND",
+    "100": "+3V3"
+   },
+   "pin_names": {
+    "1": "PE2",
+    "2": "PE3",
+    "3": "PE4",
+    "4": "PE5",
+    "5": "PE6",
+    "6": "VBAT",
+    "12": "PF0-OSC_IN",
+    "13": "PF1-OSC_OUT",
+    "14": "PG10-NRST",
+    "22": "PA2",
+    "23": "VSS",
+    "24": "VDD",
+    "25": "PA3",
+    "28": "PA6",
+    "29": "PA7",
+    "35": "VSSA",
+    "36": "VREF+",
+    "37": "VDDA",
+    "47": "PB10",
+    "48": "VSS",
+    "49": "VDD",
+    "50": "PB11",
+    "63": "VSS",
+    "64": "VDD",
+    "70": "PA9",
+    "71": "PA10",
+    "74": "VSS",
+    "75": "VDD",
+    "76": "PA13",
+    "77": "PA14",
+    "82": "PD0",
+    "83": "PD1",
+    "93": "PB6",
+    "94": "PB7",
+    "95": "PB8-BOOT0",
+    "99": "VSS",
+    "100": "VDD"
+   }
+  },
+  {
+   "ref": "C7",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "C8",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "C9",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "C10",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "C11",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "C12",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "C13",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "FB1",
+   "pins": {
+    "1": "+3V3",
+    "2": "VDDA"
+   }
+  },
+  {
+   "ref": "C14",
+   "pins": {
+    "1": "VDDA",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "C15",
+   "pins": {
+    "1": "VDDA",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "C16",
+   "pins": {
+    "1": "VDDA",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "C17",
+   "pins": {
+    "1": "VDDA",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "Y1",
+   "pins": {
+    "1": "OSC_IN",
+    "2": "GND",
+    "3": "OSC_OUT",
+    "4": "GND"
+   }
+  },
+  {
+   "ref": "C18",
+   "pins": {
+    "1": "OSC_IN",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "C19",
+   "pins": {
+    "1": "OSC_OUT",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "J7",
+   "pins": {
+    "1": "+3V3",
+    "2": "SWDIO",
+    "3": "SWCLK",
+    "4": "NRST",
+    "5": "GND"
+   },
+   "pin_names": {
+    "1": "3V3",
+    "2": "SWDIO",
+    "3": "SWCLK",
+    "4": "NRST",
+    "5": "GND"
+   }
+  },
+  {
+   "ref": "SW1",
+   "pins": {
+    "1": "NRST",
+    "2": "NC",
+    "3": "NC",
+    "4": "GND"
+   }
+  },
+  {
+   "ref": "C20",
+   "pins": {
+    "1": "NRST",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "SW2",
+   "pins": {
+    "1": "BOOT0",
+    "2": "NC",
+    "3": "NC",
+    "4": "+3V3"
+   }
+  },
+  {
+   "ref": "R2",
+   "pins": {
+    "1": "BOOT0",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "J2",
+   "pins": {
+    "1": "PI_SIG",
+    "2": "GND"
+   },
+   "pin_names": {
+    "1": "RX",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "D2",
+   "pins": {
+    "1": "PI_SIG",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "R3",
+   "pins": {
+    "1": "PI_SIG",
+    "2": "RX_MAIN"
+   }
+  },
+  {
+   "ref": "R4",
+   "pins": {
+    "1": "RX_MAIN",
+    "2": "+3V3"
+   }
+  },
+  {
+   "ref": "J3",
+   "pins": {
+    "1": "5V_ELRS",
+    "2": "GND",
+    "3": "ELRS_SIG"
+   },
+   "pin_names": {
+    "1": "+5V",
+    "2": "GND",
+    "3": "SIG"
+   }
+  },
+  {
+   "ref": "F2",
+   "pins": {
+    "1": "+5V",
+    "2": "5V_ELRS"
+   }
+  },
+  {
+   "ref": "C21",
+   "pins": {
+    "1": "5V_ELRS",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "D3",
+   "pins": {
+    "1": "ELRS_SIG",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "R5",
+   "pins": {
+    "1": "ELRS_SIG",
+    "2": "RX_SUB1"
+   }
+  },
+  {
+   "ref": "R6",
+   "pins": {
+    "1": "RX_SUB1",
+    "2": "+3V3"
+   }
+  },
+  {
+   "ref": "J4",
+   "pins": {
+    "1": "5V_HOTRC",
+    "2": "GND",
+    "3": "HOTRC_SIG"
+   },
+   "pin_names": {
+    "1": "+5V",
+    "2": "GND",
+    "3": "SBUS"
+   }
+  },
+  {
+   "ref": "F3",
+   "pins": {
+    "1": "+5V",
+    "2": "5V_HOTRC"
+   }
+  },
+  {
+   "ref": "C22",
+   "pins": {
+    "1": "5V_HOTRC",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "D4",
+   "pins": {
+    "1": "HOTRC_SIG",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "R7",
+   "pins": {
+    "1": "HOTRC_SIG",
+    "2": "RX_SUB2"
+   }
+  },
+  {
+   "ref": "R8",
+   "pins": {
+    "1": "RX_SUB2",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "J5",
+   "pins": {
+    "1": "ESC_L",
+    "2": "GND"
+   },
+   "pin_names": {
+    "1": "PWM",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "R9",
+   "pins": {
+    "1": "PWM_L",
+    "2": "ESC_L"
+   }
+  },
+  {
+   "ref": "R10",
+   "pins": {
+    "1": "ESC_L",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "D5",
+   "pins": {
+    "1": "ESC_L",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "J6",
+   "pins": {
+    "1": "ESC_R",
+    "2": "GND"
+   },
+   "pin_names": {
+    "1": "PWM",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "R11",
+   "pins": {
+    "1": "PWM_R",
+    "2": "ESC_R"
+   }
+  },
+  {
+   "ref": "R12",
+   "pins": {
+    "1": "ESC_R",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "D6",
+   "pins": {
+    "1": "ESC_R",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "R13",
+   "pins": {
+    "1": "LED_MAIN",
+    "2": "LED_MAIN_A"
+   }
+  },
+  {
+   "ref": "D7",
+   "pins": {
+    "1": "LED_MAIN_A",
+    "2": "GND"
+   },
+   "pin_names": {
+    "1": "A",
+    "2": "K"
+   }
+  },
+  {
+   "ref": "R14",
+   "pins": {
+    "1": "LED_SUB1",
+    "2": "LED_SUB1_A"
+   }
+  },
+  {
+   "ref": "D8",
+   "pins": {
+    "1": "LED_SUB1_A",
+    "2": "GND"
+   },
+   "pin_names": {
+    "1": "+",
+    "2": "-"
+   }
+  },
+  {
+   "ref": "R15",
+   "pins": {
+    "1": "LED_SUB2",
+    "2": "LED_SUB2_A"
+   }
+  },
+  {
+   "ref": "D9",
+   "pins": {
+    "1": "LED_SUB2_A",
+    "2": "GND"
+   },
+   "pin_names": {
+    "1": "+",
+    "2": "-"
+   }
+  },
+  {
+   "ref": "R16",
+   "pins": {
+    "1": "LED_STOP",
+    "2": "LED_STOP_A"
+   }
+  },
+  {
+   "ref": "D10",
+   "pins": {
+    "1": "GND",
+    "2": "LED_STOP_A"
+   },
+   "pin_names": {
+    "1": "-",
+    "2": "+"
+   }
+  },
+  {
+   "ref": "R17",
+   "pins": {
+    "1": "LED_DBG",
+    "2": "LED_DBG_A"
+   }
+  },
+  {
+   "ref": "D11",
+   "pins": {
+    "1": "LED_DBG_A",
+    "2": "GND"
+   },
+   "pin_names": {
+    "1": "A",
+    "2": "K"
+   }
+  },
+  {
+   "ref": "J8",
+   "pins": {
+    "1": "CAN_TX",
+    "2": "CAN_RX",
+    "3": "GND"
+   },
+   "pin_names": {
+    "1": "TX",
+    "2": "RX",
+    "3": "GND"
+   }
+  },
+  {
+   "ref": "J11",
+   "pins": {
+    "1": "TX_MAIN",
+    "2": "TX_SUB1",
+    "3": "TX_SUB2",
+    "4": "GND"
+   },
+   "pin_names": {
+    "1": "TX1",
+    "2": "TX2",
+    "3": "TX3",
+    "4": "GND"
+   }
+  }
+ ],
+ "layout": {
+  "width": 80,
+  "height": 60,
+  "layers": 4,
+  "thickness": 1.6,
+  "corner": 3,
+  "cornerStyle": "round",
+  "legend": "all",
+  "parts_on": "top",
+  "holes": [
+   {
+    "x": 4,
+    "y": 4,
+    "d": 3.2,
+    "plated": false
+   },
+   {
+    "x": 76,
+    "y": 4,
+    "d": 3.2,
+    "plated": false
+   },
+   {
+    "x": 4,
+    "y": 56,
+    "d": 3.2,
+    "plated": false
+   },
+   {
+    "x": 76,
+    "y": 56,
+    "d": 3.2,
+    "plated": false
+   }
+  ],
+  "defaults": {
+   "width": 0.2,
+   "clearance": 0.15,
+   "via": {
+    "d": 0.6,
+    "drill": 0.3
+   }
+  },
+  "traces": [
+   {
+    "net": "VIN_5V",
+    "width": 1.5
+   },
+   {
+    "net": "VIN_FUSED",
+    "width": 1.2
+   },
+   {
+    "net": "+5V",
+    "width": 0.8
+   },
+   {
+    "net": "5V_ELRS",
+    "width": 0.6
+   },
+   {
+    "net": "5V_HOTRC",
+    "width": 0.6
+   },
+   {
+    "net": "+3V3",
+    "width": 0.3
+   },
+   {
+    "net": "VDDA",
+    "width": 0.3
+   }
+  ],
+  "planes": [
+   {
+    "layer": "in1",
+    "net": "GND"
+   },
+   {
+    "layer": "in2",
+    "net": "+3V3"
+   }
+  ],
+  "pours": [
+   {
+    "net": "GND",
+    "layers": [
+     "top",
+     "in1",
+     "bottom"
+    ],
+    "clearance": 0.25,
+    "thermal": true,
+    "thermalGap": 0.25
+   },
+   {
+    "net": "+3V3",
+    "layers": [
+     "in2"
+    ],
+    "clearance": 0.25,
+    "thermal": true,
+    "thermalGap": 0.25
+   }
+  ],
+  "parts": [
+   {
+    "ref": "U1",
+    "x": 42,
+    "y": 30
+   },
+   {
+    "ref": "C7",
+    "x": 47.2,
+    "y": 40.6,
+    "rotation": 180
+   },
+   {
+    "ref": "C8",
+    "x": 52.3,
+    "y": 25.2,
+    "rotation": 270
+   },
+   {
+    "ref": "C9",
+    "x": 41.8,
+    "y": 19.8
+   },
+   {
+    "ref": "C10",
+    "x": 36.2,
+    "y": 19.8
+   },
+   {
+    "ref": "C11",
+    "x": 31.6,
+    "y": 35.7,
+    "rotation": 90
+   },
+   {
+    "ref": "C12",
+    "x": 31,
+    "y": 39.3,
+    "rotation": 90
+   },
+   {
+    "ref": "C13",
+    "x": 38.6,
+    "y": 41.2,
+    "rotation": 270
+   },
+   {
+    "ref": "C17",
+    "x": 52.5,
+    "y": 31.2,
+    "rotation": 270
+   },
+   {
+    "ref": "C15",
+    "x": 54.2,
+    "y": 31.2,
+    "rotation": 270
+   },
+   {
+    "ref": "C16",
+    "x": 55.9,
+    "y": 31.2,
+    "rotation": 270
+   },
+   {
+    "ref": "C14",
+    "x": 57.6,
+    "y": 31.2,
+    "rotation": 270
+   },
+   {
+    "ref": "FB1",
+    "x": 57.6,
+    "y": 28.2,
+    "rotation": 270
+   },
+   {
+    "ref": "Y1",
+    "x": 42,
+    "y": 43,
+    "rotation": 270
+   },
+   {
+    "ref": "C18",
+    "x": 38.4,
+    "y": 44,
+    "rotation": 180
+   },
+   {
+    "ref": "C19",
+    "x": 45.5,
+    "y": 44.1
+   },
+   {
+    "ref": "C20",
+    "x": 44.6,
+    "y": 40.9,
+    "rotation": 270
+   },
+   {
+    "ref": "R2",
+    "x": 31.3,
+    "y": 33,
+    "rotation": 180
+   },
+   {
+    "ref": "J2",
+    "x": 3.5,
+    "y": 14,
+    "pads": [
+     {
+      "number": "1",
+      "x": 0,
+      "y": -1.27,
+      "w": 1.8,
+      "h": 1.8,
+      "drill": 1,
+      "shape": "rect"
+     },
+     {
+      "number": "2",
+      "x": 0,
+      "y": 1.27,
+      "w": 1.8,
+      "h": 1.8,
+      "drill": 1,
+      "shape": "circle"
+     }
+    ]
+   },
+   {
+    "ref": "D2",
+    "x": 8,
+    "y": 13.5,
+    "rotation": 270
+   },
+   {
+    "ref": "R3",
+    "x": 11.5,
+    "y": 12.73
+   },
+   {
+    "ref": "R4",
+    "x": 15,
+    "y": 13.5,
+    "rotation": 270
+   },
+   {
+    "ref": "J3",
+    "x": 3.5,
+    "y": 40,
+    "pads": [
+     {
+      "number": "1",
+      "x": 0,
+      "y": -2.54,
+      "w": 1.8,
+      "h": 1.8,
+      "drill": 1,
+      "shape": "rect"
+     },
+     {
+      "number": "2",
+      "x": 0,
+      "y": 0,
+      "w": 1.8,
+      "h": 1.8,
+      "drill": 1,
+      "shape": "circle"
+     },
+     {
+      "number": "3",
+      "x": 0,
+      "y": 2.54,
+      "w": 1.8,
+      "h": 1.8,
+      "drill": 1,
+      "shape": "circle"
+     }
+    ]
+   },
+   {
+    "ref": "C21",
+    "x": 8,
+    "y": 38.4,
+    "rotation": 270
+   },
+   {
+    "ref": "F2",
+    "x": 12,
+    "y": 37.46,
+    "rotation": 180
+   },
+   {
+    "ref": "D3",
+    "x": 8,
+    "y": 43.3,
+    "rotation": 270
+   },
+   {
+    "ref": "R5",
+    "x": 11.5,
+    "y": 42.54
+   },
+   {
+    "ref": "R6",
+    "x": 15,
+    "y": 43.3,
+    "rotation": 270
+   },
+   {
+    "ref": "J4",
+    "x": 3.5,
+    "y": 26,
+    "pads_from": "J3"
+   },
+   {
+    "ref": "C22",
+    "x": 8,
+    "y": 24.4,
+    "rotation": 270
+   },
+   {
+    "ref": "F3",
+    "x": 12,
+    "y": 23.46,
+    "rotation": 180
+   },
+   {
+    "ref": "D4",
+    "x": 8,
+    "y": 29.3,
+    "rotation": 270
+   },
+   {
+    "ref": "R7",
+    "x": 11.5,
+    "y": 28.54
+   },
+   {
+    "ref": "R8",
+    "x": 15,
+    "y": 29.3,
+    "rotation": 270
+   },
+   {
+    "ref": "J1",
+    "x": 75.5,
+    "y": 16,
+    "pads": [
+     {
+      "number": "1",
+      "x": 0,
+      "y": -2.54,
+      "w": 3.6,
+      "h": 3.6,
+      "drill": 2,
+      "shape": "rect"
+     },
+     {
+      "number": "2",
+      "x": 0,
+      "y": 2.54,
+      "w": 3.6,
+      "h": 3.6,
+      "drill": 2,
+      "shape": "circle"
+     }
+    ]
+   },
+   {
+    "ref": "F1",
+    "x": 69,
+    "y": 13.46,
+    "rotation": 180
+   },
+   {
+    "ref": "Q1",
+    "x": 63,
+    "y": 13.46,
+    "rotation": 180
+   },
+   {
+    "ref": "R1",
+    "x": 60,
+    "y": 10.8,
+    "rotation": 180
+   },
+   {
+    "ref": "D1",
+    "x": 58,
+    "y": 18,
+    "rotation": 270
+   },
+   {
+    "ref": "C1",
+    "x": 54.5,
+    "y": 16.7,
+    "rotation": 270
+   },
+   {
+    "ref": "C2",
+    "x": 51.8,
+    "y": 16.7,
+    "rotation": 270
+   },
+   {
+    "ref": "C3",
+    "x": 52,
+    "y": 12.3,
+    "rotation": 270
+   },
+   {
+    "ref": "C4",
+    "x": 49.8,
+    "y": 12.3,
+    "rotation": 270
+   },
+   {
+    "ref": "U2",
+    "x": 46,
+    "y": 11,
+    "rotation": 90
+   },
+   {
+    "ref": "C5",
+    "x": 42.2,
+    "y": 12.9,
+    "rotation": 270
+   },
+   {
+    "ref": "C6",
+    "x": 40.2,
+    "y": 12.6,
+    "rotation": 270
+   },
+   {
+    "ref": "J6",
+    "x": 76,
+    "y": 31,
+    "pads_from": "J2"
+   },
+   {
+    "ref": "R11",
+    "x": 62,
+    "y": 29.73
+   },
+   {
+    "ref": "R12",
+    "x": 66,
+    "y": 30.5,
+    "rotation": 270
+   },
+   {
+    "ref": "D6",
+    "x": 71.5,
+    "y": 30.5,
+    "rotation": 270
+   },
+   {
+    "ref": "J5",
+    "x": 76,
+    "y": 42,
+    "pads_from": "J2"
+   },
+   {
+    "ref": "R9",
+    "x": 62,
+    "y": 40.73
+   },
+   {
+    "ref": "R10",
+    "x": 66,
+    "y": 41.5,
+    "rotation": 270
+   },
+   {
+    "ref": "D5",
+    "x": 71.5,
+    "y": 41.5,
+    "rotation": 270
+   },
+   {
+    "ref": "J7",
+    "x": 24,
+    "y": 3.5,
+    "pads": [
+     {
+      "number": "1",
+      "x": -5.08,
+      "y": 0,
+      "w": 1.8,
+      "h": 1.8,
+      "drill": 1,
+      "shape": "rect"
+     },
+     {
+      "number": "2",
+      "x": -2.54,
+      "y": 0,
+      "w": 1.8,
+      "h": 1.8,
+      "drill": 1,
+      "shape": "circle"
+     },
+     {
+      "number": "3",
+      "x": 0,
+      "y": 0,
+      "w": 1.8,
+      "h": 1.8,
+      "drill": 1,
+      "shape": "circle"
+     },
+     {
+      "number": "4",
+      "x": 2.54,
+      "y": 0,
+      "w": 1.8,
+      "h": 1.8,
+      "drill": 1,
+      "shape": "circle"
+     },
+     {
+      "number": "5",
+      "x": 5.08,
+      "y": 0,
+      "w": 1.8,
+      "h": 1.8,
+      "drill": 1,
+      "shape": "circle"
+     }
+    ]
+   },
+   {
+    "ref": "J8",
+    "x": 36,
+    "y": 3.5,
+    "rotation": 90,
+    "pads_from": "J3"
+   },
+   {
+    "ref": "J11",
+    "x": 48,
+    "y": 3.5,
+    "pads": [
+     {
+      "number": "1",
+      "x": -3.81,
+      "y": 0,
+      "w": 1.8,
+      "h": 1.8,
+      "drill": 1,
+      "shape": "rect"
+     },
+     {
+      "number": "2",
+      "x": -1.27,
+      "y": 0,
+      "w": 1.8,
+      "h": 1.8,
+      "drill": 1,
+      "shape": "circle"
+     },
+     {
+      "number": "3",
+      "x": 1.27,
+      "y": 0,
+      "w": 1.8,
+      "h": 1.8,
+      "drill": 1,
+      "shape": "circle"
+     },
+     {
+      "number": "4",
+      "x": 3.81,
+      "y": 0,
+      "w": 1.8,
+      "h": 1.8,
+      "drill": 1,
+      "shape": "circle"
+     }
+    ]
+   },
+   {
+    "ref": "R13",
+    "x": 20,
+    "y": 52.4,
+    "rotation": 270
+   },
+   {
+    "ref": "R14",
+    "x": 25,
+    "y": 52.4,
+    "rotation": 270
+   },
+   {
+    "ref": "R15",
+    "x": 30,
+    "y": 52.4,
+    "rotation": 270
+   },
+   {
+    "ref": "R16",
+    "x": 35,
+    "y": 52.4,
+    "rotation": 270
+   },
+   {
+    "ref": "R17",
+    "x": 40,
+    "y": 52.4,
+    "rotation": 270
+   },
+   {
+    "ref": "D7",
+    "x": 20,
+    "y": 56,
+    "rotation": 270
+   },
+   {
+    "ref": "D8",
+    "x": 25,
+    "y": 56,
+    "rotation": 270
+   },
+   {
+    "ref": "D9",
+    "x": 30,
+    "y": 56,
+    "rotation": 270
+   },
+   {
+    "ref": "D10",
+    "x": 35,
+    "y": 56,
+    "rotation": 90
+   },
+   {
+    "ref": "D11",
+    "x": 40,
+    "y": 56,
+    "rotation": 270
+   },
+   {
+    "ref": "SW1",
+    "x": 53,
+    "y": 54
+   },
+   {
+    "ref": "SW2",
+    "x": 64,
+    "y": 54
+   }
+  ]
+ },
+ "label_changes": [
+  {
+   "id": "ref:J2",
+   "hidden": true
+  },
+  {
+   "id": "ref:J4",
+   "hidden": true
+  },
+  {
+   "id": "ref:J3",
+   "hidden": true
+  },
+  {
+   "id": "name:J2",
+   "text": "J2 PI",
+   "side": "top",
+   "x": 1.6,
+   "y": 14,
+   "size": 1,
+   "rotation": 90
+  },
+  {
+   "id": "name:J4",
+   "text": "J4 HOTRC",
+   "side": "top",
+   "x": 1.6,
+   "y": 26,
+   "size": 1,
+   "rotation": 90
+  },
+  {
+   "id": "name:J3",
+   "text": "J3 ELRS",
+   "side": "top",
+   "x": 1.6,
+   "y": 40,
+   "size": 1,
+   "rotation": 90
+  },
+  {
+   "id": "ref:C22",
+   "x": 9.7,
+   "y": 26.3,
+   "rotation": 90
+  },
+  {
+   "id": "ref:D4",
+   "x": 9.3,
+   "y": 30.6,
+   "rotation": 90
+  },
+  {
+   "id": "ref:C21",
+   "x": 9.7,
+   "y": 40.3,
+   "rotation": 90
+  },
+  {
+   "id": "ref:D3",
+   "x": 9.3,
+   "y": 44.6,
+   "rotation": 90
+  },
+  {
+   "id": "top:J4:1",
+   "text": "5V",
+   "side": "top",
+   "x": 5.7,
+   "y": 22.2,
+   "size": 1,
+   "rotation": 0
+  },
+  {
+   "id": "top:J4:2",
+   "text": "GND",
+   "side": "top",
+   "x": 5.9,
+   "y": 26,
+   "size": 1,
+   "rotation": 0
+  },
+  {
+   "id": "top:J4:3",
+   "text": "SIG",
+   "side": "top",
+   "x": 5.8,
+   "y": 29.8,
+   "size": 1,
+   "rotation": 0
+  },
+  {
+   "id": "top:J3:1",
+   "text": "5V",
+   "side": "top",
+   "x": 5.7,
+   "y": 36.2,
+   "size": 1,
+   "rotation": 0
+  },
+  {
+   "id": "top:J3:2",
+   "text": "GND",
+   "side": "top",
+   "x": 5.9,
+   "y": 40,
+   "size": 1,
+   "rotation": 0
+  },
+  {
+   "id": "top:J3:3",
+   "text": "SIG",
+   "side": "top",
+   "x": 5.8,
+   "y": 43.8,
+   "size": 1,
+   "rotation": 0
+  },
+  {
+   "id": "ref:J11",
+   "x": 48,
+   "y": 1.83,
+   "rotation": 0
+  },
+  {
+   "id": "top:J11:1",
+   "text": "TX1",
+   "side": "top",
+   "x": 44.19,
+   "y": 6.2,
+   "size": 1,
+   "rotation": 90
+  },
+  {
+   "id": "top:J11:2",
+   "text": "TX2",
+   "side": "top",
+   "x": 46.73,
+   "y": 6.2,
+   "size": 1,
+   "rotation": 90
+  },
+  {
+   "id": "top:J11:3",
+   "text": "TX3",
+   "side": "top",
+   "x": 49.27,
+   "y": 6.2,
+   "size": 1,
+   "rotation": 90
+  },
+  {
+   "id": "top:J11:4",
+   "text": "GND",
+   "side": "top",
+   "x": 51.81,
+   "y": 6.2,
+   "size": 1,
+   "rotation": 90
+  },
+  {
+   "id": "ref:D10",
+   "x": 36.91,
+   "y": 55.88,
+   "rotation": 90
+  },
+  {
+   "id": "ref:D11",
+   "x": 41.91,
+   "y": 55.88,
+   "rotation": 90
+  },
+  {
+   "id": "led:main",
+   "text": "MAIN",
+   "side": "top",
+   "x": 20,
+   "y": 58.75,
+   "size": 1,
+   "rotation": 0
+  },
+  {
+   "id": "led:sub1",
+   "text": "SUB1",
+   "side": "top",
+   "x": 25,
+   "y": 58.75,
+   "size": 1,
+   "rotation": 0
+  },
+  {
+   "id": "led:sub2",
+   "text": "SUB2",
+   "side": "top",
+   "x": 30,
+   "y": 58.75,
+   "size": 1,
+   "rotation": 0
+  },
+  {
+   "id": "led:stop",
+   "text": "STOP",
+   "side": "top",
+   "x": 35,
+   "y": 58.75,
+   "size": 1,
+   "rotation": 0
+  },
+  {
+   "id": "led:dbg",
+   "text": "DBG",
+   "side": "top",
+   "x": 40,
+   "y": 58.75,
+   "size": 1,
+   "rotation": 0
+  },
+  {
+   "id": "sw:reset",
+   "text": "RESET",
+   "side": "top",
+   "x": 53,
+   "y": 58,
+   "size": 1,
+   "rotation": 0
+  },
+  {
+   "id": "sw:boot",
+   "text": "BOOT",
+   "side": "top",
+   "x": 64,
+   "y": 58,
+   "size": 1,
+   "rotation": 0
+  }
+ ]
+}
