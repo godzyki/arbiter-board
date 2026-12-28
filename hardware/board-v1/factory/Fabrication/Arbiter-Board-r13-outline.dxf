@@ -1,0 +1,292 @@
+999
+Cuprio board outline, 80.0 x 60.0 mm, origin at the bottom-left corner as in the Gerbers. Units: millimetres.
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1009
+  9
+$INSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$EXTMIN
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$EXTMAX
+ 10
+80.0
+ 20
+60.0
+ 30
+0.0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LTYPE
+ 70
+1
+  0
+LTYPE
+  2
+CONTINUOUS
+ 70
+0
+  3
+Solid line
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+ 70
+3
+  0
+LAYER
+  2
+0
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+OUTLINE
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+HOLES
+ 70
+0
+ 62
+1
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+LINE
+  8
+OUTLINE
+ 10
+3.0
+ 20
+0.0
+ 30
+0.0
+ 11
+77.0
+ 21
+0.0
+ 31
+0.0
+  0
+ARC
+  8
+OUTLINE
+ 10
+77.0
+ 20
+3.0
+ 30
+0.0
+ 40
+3.0
+ 50
+270.0
+ 51
+0.0
+  0
+LINE
+  8
+OUTLINE
+ 10
+80.0
+ 20
+3.0
+ 30
+0.0
+ 11
+80.0
+ 21
+57.0
+ 31
+0.0
+  0
+ARC
+  8
+OUTLINE
+ 10
+77.0
+ 20
+57.0
+ 30
+0.0
+ 40
+3.0
+ 50
+0.0
+ 51
+90.0
+  0
+LINE
+  8
+OUTLINE
+ 10
+77.0
+ 20
+60.0
+ 30
+0.0
+ 11
+3.0
+ 21
+60.0
+ 31
+0.0
+  0
+ARC
+  8
+OUTLINE
+ 10
+3.0
+ 20
+57.0
+ 30
+0.0
+ 40
+3.0
+ 50
+90.0
+ 51
+180.0
+  0
+LINE
+  8
+OUTLINE
+ 10
+0.0
+ 20
+57.0
+ 30
+0.0
+ 11
+0.0
+ 21
+3.0
+ 31
+0.0
+  0
+ARC
+  8
+OUTLINE
+ 10
+3.0
+ 20
+3.0
+ 30
+0.0
+ 40
+3.0
+ 50
+180.0
+ 51
+270.0
+  0
+CIRCLE
+  8
+HOLES
+ 10
+4.0
+ 20
+56.0
+ 30
+0.0
+ 40
+1.6
+  0
+CIRCLE
+  8
+HOLES
+ 10
+76.0
+ 20
+56.0
+ 30
+0.0
+ 40
+1.6
+  0
+CIRCLE
+  8
+HOLES
+ 10
+4.0
+ 20
+4.0
+ 30
+0.0
+ 40
+1.6
+  0
+CIRCLE
+  8
+HOLES
+ 10
+76.0
+ 20
+4.0
+ 30
+0.0
+ 40
+1.6
+  0
+ENDSEC
+  0
+EOF

@@ -1,0 +1,18 @@
+Arbiter Board r13 - Stencil specification
+Made with Cuprio on 2026-12-28. Positions in mm from the board's bottom-left corner, y up, as in the Gerbers.
+
+Thickness   0.12 mm (0.12 mm, the usual foil: nothing on the board is finer than it prints well)
+Type        laser cut stainless steel, framed or frameless
+
+Top stencil (F_Paste)
+  Apertures         228, 180.9 mm² of paste
+  Narrowest         0.3 mm (U1 pad 100)
+  Finest pitch      0.5 mm (U1)
+  Large pads (over 4 mm²):
+    D1: 2 pads, up to 4.49 mm²
+    F1: 2 pads, up to 4.92 mm²
+
+Notes
+  - Apertures are the pads themselves (1:1), as the paste Gerbers draw them.
+  - Large pads are printed whole; for a thermal pad, a window-pane aperture (about 60 % coverage) leaves fewer voids. Ask the stencil maker if that matters.
+  - The board has no fiducials of its own: the assembler aligns on the panel's (JLCPCB adds them to its rails), or use Cuprio's panel, which carries three.

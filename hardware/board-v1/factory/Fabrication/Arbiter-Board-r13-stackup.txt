@@ -1,0 +1,22 @@
+Arbiter Board r13 - Stack-up
+Made with Cuprio on 2026-12-28. Positions in mm from the board's bottom-left corner, y up, as in the Gerbers.
+
+Layer               Material               Thickness (mm)  εr
+------------------  ---------------------  --------------  ---
+Top silkscreen      White epoxy ink                 0.010
+Top solder mask     Green LPI                       0.010
+Top copper          Copper, 1 oz finished           0.035
+Prepreg             FR-4 prepreg (7628)             0.210  4.4
+Inner 1 copper      Copper, 0.5 oz                  0.015
+Core                FR-4                            1.080  4.5
+Inner 2 copper      Copper, 0.5 oz                  0.015
+Prepreg             FR-4 prepreg (7628)             0.210  4.4
+Bottom copper       Copper, 1 oz finished           0.035
+Bottom solder mask  Green LPI                       0.010
+Bottom silkscreen   White epoxy ink                 0.010
+
+Finished thickness  1.60 mm (laminate and copper)
+Surface finish      HASL (with lead)
+
+Notes
+  - Construction is the fab's standard for this layer count; their stack-up for the order has the exact prepreg and core thicknesses.

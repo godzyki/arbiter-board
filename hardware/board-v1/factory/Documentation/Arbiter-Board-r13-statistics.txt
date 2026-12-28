@@ -1,0 +1,41 @@
+Arbiter Board r13 - Board statistics
+Made with Cuprio on 2026-12-28. Positions in mm from the board's bottom-left corner, y up, as in the Gerbers.
+
+Board
+  Size              80 x 60 mm (47.92 cm²), R 3 corners
+  Layers            4 copper, 1.6 mm thick
+  Finish            HASL (with lead); green solder mask, white silkscreen; vias tented
+
+Parts
+  Placed            69 (69 on top, 0 on the bottom)
+  Mounting          60 surface mount, 9 through-hole
+  Unique parts      27
+  Bare copper       0 (test pads, net ties: nothing mounted)
+
+Pads and holes
+  Pads              254: 228 surface on top, 0 surface on the bottom, 26 through-hole, 0 unplated
+  Mounting holes    4 (0 plated); slots 0
+  Drills            235 plated, 4 unplated, 4 tool sizes, smallest 0.3 mm
+  Vias              209: 209 x 0.6/0.3 mm (pad/drill)
+
+Copper
+  Track length      678.88 mm in 253 segments
+    Top             499.34 mm
+    Inner 1         0 mm
+    Inner 2         0 mm
+    Bottom          179.54 mm
+  Track widths      0.2, 0.3, 0.6, 0.8, 1.2, 1.5 mm
+  Pours             GND on top, GND on inner 1, GND on bottom, +3V3 on inner 2
+  Nets              40
+
+Smallest features used
+  Track             0.2 mm
+  Space             0.15 mm (the design rule the routing kept; the checks below say whether anything is closer)
+  Drill             0.3 mm
+  Via               0.6 mm pad
+  Annular ring      0.15 mm on vias, 0.4 mm on through-hole pads
+  Copper to edge    0.25 mm
+  Silkscreen        1 mm text, 0.153 mm lines
+
+Checks
+  0 errors, 1 warning open

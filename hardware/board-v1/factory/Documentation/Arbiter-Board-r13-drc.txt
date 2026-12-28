@@ -1,0 +1,14 @@
+Arbiter Board r13 - Design rule check
+Made with Cuprio on 2026-12-28. Positions in mm from the board's bottom-left corner, y up, as in the Gerbers.
+
+Run on the routed copper in this package. 0 errors, 1 warning.
+
+Rules
+  Clearance         0.15 mm (default), 0.15 mm for Connect VIN_5V, 0.15 mm for Connect VIN_FUSED, 0.15 mm for Connect +5V, 0.15 mm for Connect 5V_ELRS, 0.15 mm for Connect 5V_HOTRC, 0.15 mm for Connect +3V3, 0.15 mm for Connect VDDA
+  Trace width       0.2 mm (default), 1.5 mm for Connect VIN_5V, 1.2 mm for Connect VIN_FUSED, 0.8 mm for Connect +5V, 0.6 mm for Connect 5V_ELRS, 0.6 mm for Connect 5V_HOTRC, 0.3 mm for Connect +3V3, 0.3 mm for Connect VDDA
+  Via               0.6 mm pad, 0.3 mm drill
+  Copper to edge    0.25 mm
+  Fab limits        0.127 mm trace, 0.127 mm space, 0.45 mm via with 0.2 mm drill
+
+Connect (1)
+  warning    One bend is 90° or sharper. Check NRST at (42.5, 38.4) on top. Prefer 45° bends where clearance, junctions and pair spacing allow.

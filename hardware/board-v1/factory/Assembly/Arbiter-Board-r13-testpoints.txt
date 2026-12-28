@@ -1,0 +1,50 @@
+Arbiter Board r13 - Test points
+Made with Cuprio on 2026-12-28. Positions in mm from the board's bottom-left corner, y up, as in the Gerbers.
+
+40 nets: 0 with a test point, 40 reachable on a pad (through-hole, or surface pads 0.5 mm and wider), 0 with nothing a probe can land on.
+A flying-probe tester reaches both sides; a bed of nails works best from one side, so the side of each point matters.
+
+Net         Test points  Other probe targets
+----------  -----------  -------------------------------------------
++3V3        -            C7.1 (top), C8.1 (top), C9.1 (top) +12
++5V         -            F2.1 (top), F3.1 (top), Q1.2 (top) +7
+5V_ELRS     -            J3.1 (both sides), C21.1 (top), F2.2 (top)
+5V_HOTRC    -            J4.1 (both sides), C22.1 (top), F3.2 (top)
+BOOT0       -            R2.1 (top), SW2.1 (top)
+CAN_RX      -            J8.2 (both sides)
+CAN_TX      -            J8.1 (both sides)
+ELRS_SIG    -            J3.3 (both sides), R5.1 (top)
+ESC_L       -            J5.1 (both sides), R9.2 (top), R10.1 (top)
+ESC_R       -            J6.1 (both sides), R11.2 (top), R12.1 (top)
+GND         -            C7.2 (top), C8.2 (top), C9.2 (top) +43
+HOTRC_SIG   -            J4.3 (both sides), R7.1 (top)
+LED_DBG     -            R17.1 (top)
+LED_DBG_A   -            R17.2 (top), D11.1 (top)
+LED_MAIN    -            R13.1 (top)
+LED_MAIN_A  -            R13.2 (top), D7.1 (top)
+LED_STOP    -            R16.1 (top)
+LED_STOP_A  -            R16.2 (top), D10.2 (top)
+LED_SUB1    -            R14.1 (top)
+LED_SUB1_A  -            R14.2 (top), D8.1 (top)
+LED_SUB2    -            R15.1 (top)
+LED_SUB2_A  -            R15.2 (top), D9.1 (top)
+NRST        -            C20.1 (top), J7.4 (both sides), SW1.1 (top)
+OSC_IN      -            Y1.1 (top), C18.1 (top)
+OSC_OUT     -            Y1.3 (top), C19.1 (top)
+PI_SIG      -            J2.1 (both sides), R3.1 (top)
+PWM_L       -            R9.1 (top)
+PWM_R       -            R11.1 (top)
+Q1_GATE     -            Q1.1 (top), R1.1 (top)
+RX_MAIN     -            R3.2 (top), R4.1 (top)
+RX_SUB1     -            R5.2 (top), R6.1 (top)
+RX_SUB2     -            R7.2 (top), R8.1 (top)
+SWCLK       -            J7.3 (both sides)
+SWDIO       -            J7.2 (both sides)
+TX_MAIN     -            J11.1 (both sides)
+TX_SUB1     -            J11.2 (both sides)
+TX_SUB2     -            J11.3 (both sides)
+VDDA        -            C17.1 (top), C15.1 (top), C16.1 (top) +2
+VIN_5V      -            J1.1 (both sides), F1.1 (top)
+VIN_FUSED   -            F1.2 (top), Q1.3 (top)
+
+Every target with its position is in the CSV beside this file.

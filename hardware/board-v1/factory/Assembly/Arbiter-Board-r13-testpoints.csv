@@ -1,0 +1,140 @@
+Net,Ref,Pin,Kind,Side,X (mm),Y (mm),Size (mm)
++3V3,C7,1,pad,top,47.900,19.400,0.800
++3V3,C8,1,pad,top,52.300,35.500,0.800
++3V3,C9,1,pad,top,41.100,40.200,0.800
++3V3,C10,1,pad,top,35.500,40.200,0.800
++3V3,C11,1,pad,top,31.600,23.600,0.800
++3V3,C12,1,pad,top,31.000,19.700,1.350
++3V3,C13,1,pad,top,38.600,19.500,0.800
++3V3,FB1,1,pad,top,57.600,32.500,0.800
++3V3,R4,2,pad,top,15.000,45.747,0.806
++3V3,R6,2,pad,top,15.000,15.947,0.806
++3V3,U2,5,pad,top,44.700,48.050,0.622
++3V3,C5,1,pad,top,42.200,48.100,1.350
++3V3,C6,1,pad,top,40.200,48.100,0.800
++3V3,J7,1,through-hole pad,both,18.920,56.500,1.800
++3V3,SW2,4,pad,top,67.000,4.150,0.750
++5V,F2,1,pad,top,13.100,22.540,1.000
++5V,F3,1,pad,top,13.100,36.540,1.000
++5V,Q1,2,pad,top,61.850,45.590,0.600
++5V,D1,1,pad,top,58.000,44.361,2.047
++5V,C1,1,pad,top,54.500,44.893,1.485
++5V,C2,1,pad,top,51.800,44.893,1.485
++5V,C3,1,pad,top,52.000,48.400,0.800
++5V,C4,1,pad,top,49.800,48.700,1.350
++5V,U2,1,pad,top,47.300,48.050,0.622
++5V,U2,3,pad,top,47.300,49.950,0.622
+5V_ELRS,J3,1,through-hole pad,both,3.500,22.540,1.800
+5V_ELRS,C21,1,pad,top,8.000,22.600,1.350
+5V_ELRS,F2,2,pad,top,10.900,22.540,1.000
+5V_HOTRC,J4,1,through-hole pad,both,3.500,36.540,1.800
+5V_HOTRC,C22,1,pad,top,8.000,36.600,1.350
+5V_HOTRC,F3,2,pad,top,10.900,36.540,1.000
+BOOT0,R2,1,pad,top,32.053,27.000,0.806
+BOOT0,SW2,1,pad,top,61.000,7.850,0.750
+CAN_RX,J8,2,through-hole pad,both,36.000,56.500,1.800
+CAN_TX,J8,1,through-hole pad,both,33.460,56.500,1.800
+ELRS_SIG,J3,3,through-hole pad,both,3.500,17.460,1.800
+ELRS_SIG,R5,1,pad,top,10.747,17.460,0.806
+ESC_L,J5,1,through-hole pad,both,76.000,19.270,1.800
+ESC_L,R9,2,pad,top,62.753,19.270,0.806
+ESC_L,R10,1,pad,top,66.000,19.253,0.806
+ESC_R,J6,1,through-hole pad,both,76.000,30.270,1.800
+ESC_R,R11,2,pad,top,62.753,30.270,0.806
+ESC_R,R12,1,pad,top,66.000,30.253,0.806
+GND,C7,2,pad,top,46.500,19.400,0.800
+GND,C8,2,pad,top,52.300,34.100,0.800
+GND,C9,2,pad,top,42.500,40.200,0.800
+GND,C10,2,pad,top,36.900,40.200,0.800
+GND,C11,2,pad,top,31.600,25.000,0.800
+GND,C12,2,pad,top,31.000,21.700,1.350
+GND,C13,2,pad,top,38.600,18.100,0.800
+GND,C17,2,pad,top,52.500,28.100,0.800
+GND,C15,2,pad,top,54.200,28.100,0.800
+GND,C16,2,pad,top,55.900,28.100,0.800
+GND,C14,2,pad,top,57.600,28.100,0.800
+GND,Y1,2,pad,top,41.150,15.900,1.200
+GND,Y1,4,pad,top,42.850,18.100,1.200
+GND,C18,2,pad,top,37.700,16.000,0.800
+GND,C19,2,pad,top,46.200,15.900,0.800
+GND,C20,2,pad,top,44.600,18.400,0.800
+GND,R2,2,pad,top,30.547,27.000,0.806
+GND,J2,2,through-hole pad,both,3.500,44.730,1.800
+GND,J3,2,through-hole pad,both,3.500,20.000,1.800
+GND,C21,2,pad,top,8.000,20.600,1.350
+GND,J4,2,through-hole pad,both,3.500,34.000,1.800
+GND,C22,2,pad,top,8.000,34.600,1.350
+GND,R8,2,pad,top,15.000,29.947,0.806
+GND,J1,2,through-hole pad,both,75.500,41.460,3.600
+GND,R1,2,pad,top,59.247,49.200,0.806
+GND,D1,2,pad,top,58.000,39.639,2.047
+GND,C1,2,pad,top,54.500,41.707,1.485
+GND,C2,2,pad,top,51.800,41.707,1.485
+GND,C3,2,pad,top,52.000,47.000,0.800
+GND,C4,2,pad,top,49.800,46.700,1.350
+GND,U2,2,pad,top,47.300,48.999,0.622
+GND,C5,2,pad,top,42.200,46.100,1.350
+GND,C6,2,pad,top,40.200,46.700,0.800
+GND,J6,2,through-hole pad,both,76.000,27.730,1.800
+GND,R12,2,pad,top,66.000,28.747,0.806
+GND,J5,2,through-hole pad,both,76.000,16.730,1.800
+GND,R10,2,pad,top,66.000,17.747,0.806
+GND,J7,5,through-hole pad,both,29.080,56.500,1.800
+GND,J8,3,through-hole pad,both,38.540,56.500,1.800
+GND,J11,4,through-hole pad,both,51.810,56.500,1.800
+GND,D7,2,pad,top,20.000,5.050,1.000
+GND,D8,2,pad,top,25.000,5.050,1.000
+GND,D9,2,pad,top,30.000,5.050,1.000
+GND,D10,1,pad,top,35.000,2.900,1.000
+GND,D11,2,pad,top,40.000,5.050,1.000
+GND,SW1,4,pad,top,56.000,4.150,0.750
+HOTRC_SIG,J4,3,through-hole pad,both,3.500,31.460,1.800
+HOTRC_SIG,R7,1,pad,top,10.747,31.460,0.806
+LED_DBG,R17,1,pad,top,40.000,8.353,0.806
+LED_DBG_A,R17,2,pad,top,40.000,6.847,0.806
+LED_DBG_A,D11,1,pad,top,40.000,2.950,1.000
+LED_MAIN,R13,1,pad,top,20.000,8.353,0.806
+LED_MAIN_A,R13,2,pad,top,20.000,6.847,0.806
+LED_MAIN_A,D7,1,pad,top,20.000,2.950,1.000
+LED_STOP,R16,1,pad,top,35.000,8.353,0.806
+LED_STOP_A,R16,2,pad,top,35.000,6.847,0.806
+LED_STOP_A,D10,2,pad,top,35.000,5.100,1.000
+LED_SUB1,R14,1,pad,top,25.000,8.353,0.806
+LED_SUB1_A,R14,2,pad,top,25.000,6.847,0.806
+LED_SUB1_A,D8,1,pad,top,25.000,2.950,1.000
+LED_SUB2,R15,1,pad,top,30.000,8.353,0.806
+LED_SUB2_A,R15,2,pad,top,30.000,6.847,0.806
+LED_SUB2_A,D9,1,pad,top,30.000,2.950,1.000
+NRST,C20,1,pad,top,44.600,19.800,0.800
+NRST,J7,4,through-hole pad,both,26.540,56.500,1.800
+NRST,SW1,1,pad,top,50.000,7.850,0.750
+OSC_IN,Y1,1,pad,top,41.150,18.100,1.200
+OSC_IN,C18,1,pad,top,39.100,16.000,0.800
+OSC_OUT,Y1,3,pad,top,42.850,15.900,1.200
+OSC_OUT,C19,1,pad,top,44.800,15.900,0.800
+PI_SIG,J2,1,through-hole pad,both,3.500,47.270,1.800
+PI_SIG,R3,1,pad,top,10.747,47.270,0.806
+PWM_L,R9,1,pad,top,61.247,19.270,0.806
+PWM_R,R11,1,pad,top,61.247,30.270,0.806
+Q1_GATE,Q1,1,pad,top,61.850,47.490,0.600
+Q1_GATE,R1,1,pad,top,60.753,49.200,0.806
+RX_MAIN,R3,2,pad,top,12.253,47.270,0.806
+RX_MAIN,R4,1,pad,top,15.000,47.253,0.806
+RX_SUB1,R5,2,pad,top,12.253,17.460,0.806
+RX_SUB1,R6,1,pad,top,15.000,17.453,0.806
+RX_SUB2,R7,2,pad,top,12.253,31.460,0.806
+RX_SUB2,R8,1,pad,top,15.000,31.453,0.806
+SWCLK,J7,3,through-hole pad,both,24.000,56.500,1.800
+SWDIO,J7,2,through-hole pad,both,21.460,56.500,1.800
+TX_MAIN,J11,1,through-hole pad,both,44.190,56.500,1.800
+TX_SUB1,J11,2,through-hole pad,both,46.730,56.500,1.800
+TX_SUB2,J11,3,through-hole pad,both,49.270,56.500,1.800
+VDDA,C17,1,pad,top,52.500,29.500,0.800
+VDDA,C15,1,pad,top,54.200,29.500,0.800
+VDDA,C16,1,pad,top,55.900,29.500,0.800
+VDDA,C14,1,pad,top,57.600,29.500,0.800
+VDDA,FB1,2,pad,top,57.600,31.100,0.800
+VIN_5V,J1,1,through-hole pad,both,75.500,46.540,3.600
+VIN_5V,F1,1,pad,top,70.853,46.540,1.407
+VIN_FUSED,F1,2,pad,top,67.147,46.540,1.407
+VIN_FUSED,Q1,3,pad,top,64.150,46.540,0.600
