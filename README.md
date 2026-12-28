@@ -18,7 +18,7 @@
 - `docs/pinout.md` — распиновка STM32G474VET6 (принята за основу)
 - `docs/pi-task-uk.md` — ТЗ на доработку ПЗ Raspberry Pi (укр.)
 - `firmware/` — проект STM32CubeIDE; `firmware/core` — переносимое ядро с тестами (см. `firmware/README.md`)
-- `hardware/` — требования к плате (`board-requirements.md`), схема и разводка
+- `hardware/` — требования к плате (`board-requirements.md`), схема и разводка версии 1 (`board-v1/`)
 - `tools/` — скрипты для дампов UART и проверки кадров CRSF и SBUS
 
 ## Правила
