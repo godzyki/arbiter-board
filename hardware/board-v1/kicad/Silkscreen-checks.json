@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "minimumAutomaticTextHeightMm": 1,
+  "cadText": "KiCad silkscreen uses shared stroke artwork. References retain hidden native text; other source text is on the assembly layers. Edit in Cuprio and re-export to regenerate print, or edit the stroke artwork directly in KiCad.",
+  "printedLabels": 110,
+  "hiddenReferences": [
+    "J2",
+    "J3",
+    "J4"
+  ],
+  "conflicts": [
+    {
+      "id": "top:J4:2",
+      "reason": "On J4's pad: the fab clips text off copper"
+    },
+    {
+      "id": "top:J3:2",
+      "reason": "On J3's pad: the fab clips text off copper"
+    },
+    {
+      "id": "led:stop",
+      "reason": "Over D10's printed outline"
+    }
+  ],
+  "undersized": [],
+  "marksNeedingReview": [],
+  "status": "review",
+  "note": "Checks apply to printed silkscreen, not electrical safety. Hidden references remain in CAD and assembly data. Verify any omitted polarity marks before manufacturing."
+}

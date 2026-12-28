@@ -1,0 +1,77 @@
+3D models bundled by Cuprio
+
+Extract the entire ZIP and open the .kicad_pro project. Keep cuprio.3dshapes beside the board.
+Models use project-relative paths; no separate library installation is required.
+VRML models are for KiCad's 3D viewer. For mechanical CAD, use Cuprio's board-and-parts STEP export.
+Approximate models are visual stand-ins, not verified mechanical envelopes.
+Supplier model source: JLCEDA/EasyEDA library (https://lceda.cn/ and https://easyeda.com/), converted from the model used by the Cuprio preview.
+
+C1: supplier model
+C2: supplier model
+C3: supplier model
+C4: supplier model
+C5: supplier model
+C6: supplier model
+C7: supplier model
+C8: supplier model
+C9: supplier model
+D1: supplier model
+D2: supplier model
+D3: supplier model
+D4: supplier model
+D5: supplier model
+D6: supplier model
+D7: supplier model
+D8: supplier model
+D9: supplier model
+F1: supplier model
+F2: supplier model
+F3: supplier model
+J1: approximate preview shape
+J2: approximate preview shape
+J3: approximate preview shape
+J4: approximate preview shape
+J5: approximate preview shape
+J6: approximate preview shape
+J7: approximate preview shape
+J8: approximate preview shape
+Q1: supplier model
+R1: supplier model
+R2: supplier model
+R3: supplier model
+R4: supplier model
+R5: supplier model
+R6: supplier model
+R7: supplier model
+R8: supplier model
+R9: supplier model
+U1: supplier model
+U2: supplier model
+Y1: supplier model
+C10: supplier model
+C11: supplier model
+C12: supplier model
+C13: supplier model
+C14: supplier model
+C15: supplier model
+C16: supplier model
+C17: supplier model
+C18: supplier model
+C19: supplier model
+C20: supplier model
+C21: supplier model
+C22: supplier model
+D10: supplier model
+D11: supplier model
+FB1: supplier model
+J11: approximate preview shape
+R10: supplier model
+R11: supplier model
+R12: supplier model
+R13: supplier model
+R14: supplier model
+R15: supplier model
+R16: supplier model
+R17: supplier model
+SW1: supplier model
+SW2: supplier model

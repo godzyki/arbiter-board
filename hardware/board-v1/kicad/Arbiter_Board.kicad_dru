@@ -1,0 +1,3 @@
+(version 1)
+(rule "U1 pads off the pour F.Cu" (layer "F.Cu") (condition "A.Type == 'Pad' && A.memberOfFootprint('U1') && (A.Pad_Number == '63' || A.Pad_Number == '48' || A.Pad_Number == '23')") (constraint zone_connection none))
+(rule "U2 pads off the pour F.Cu" (layer "F.Cu") (condition "A.Type == 'Pad' && A.memberOfFootprint('U2') && (A.Pad_Number == '2')") (constraint zone_connection none))
